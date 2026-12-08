@@ -2,10 +2,6 @@
 
 [English](README.md) | [简体中文](README-zh.md)
 
-[![Contest](https://img.shields.io/badge/COMAP-2026%20ICM%20Problem%20D-blue)](https://www.comap.com/)
-[![Award](https://img.shields.io/badge/Award-Honorable%20Mention-brightgreen)](#award--judges-feedback)
-[![Team](https://img.shields.io/badge/Team-%232623021-orange)](#)
-
 > Solution archive and official judges' feedback report for the **2026 Interdisciplinary Contest in Modeling (ICM) Problem D: Managing Sports for Success** (Team `#2623021`).
 
 ---

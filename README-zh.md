@@ -2,10 +2,6 @@
 
 [English](README.md) | [简体中文](README-zh.md)
 
-[![Contest](https://img.shields.io/badge/COMAP-2026%20ICM%20Problem%20D-blue)](https://www.comap.com/)
-[![Award](https://img.shields.io/badge/Award-Honorable%20Mention-brightgreen)](#奖项与评委反馈)
-[![Team](https://img.shields.io/badge/Team-%232623021-orange)](#)
-
 > **2026 年美国大学生数学建模竞赛（ICM）D 题《Managing Sports for Success》** 参赛论文归档与官方评委反馈报告（队伍编号：`#2623021`）。
 
 ---
