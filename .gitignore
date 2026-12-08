@@ -1,0 +1,7 @@
+# Only track the archived paper, feedback, and READMEs
+*
+!.gitignore
+!README.md
+!README-zh.md
+!2623021.pdf
+!2623021Feedback.pdf
