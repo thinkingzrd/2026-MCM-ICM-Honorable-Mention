@@ -1,8 +1,8 @@
 # 2026 ICM Problem D: MDP-Based Financial Optimization for the New York Knicks
 
-[English](README.md) | [简体中文](README-zh.md)
+[English](README.md) | [简体中文](README-zh.md) | [COMAP Official Website](https://www.comap.org/)
 
-> Solution archive and official judges' feedback report for the **2026 Interdisciplinary Contest in Modeling (ICM) Problem D: Managing Sports for Success** (Team `#2623021`).
+> Solution archive and official judges' feedback report for the **2026 [COMAP](https://www.comap.org/) Interdisciplinary Contest in Modeling (ICM) Problem D: Managing Sports for Success** (Team `#2623021`).
 
 ---
 

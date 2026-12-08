@@ -1,8 +1,8 @@
 # 2026 美国大学生数学建模竞赛（ICM Problem D）：基于 MDP 的纽约尼克斯队财务优化决策研究
 
-[English](README.md) | [简体中文](README-zh.md)
+[English](README.md) | [简体中文](README-zh.md) | [COMAP 官网](https://www.comap.org/)
 
-> **2026 年美国大学生数学建模竞赛（ICM）D 题《Managing Sports for Success》** 参赛论文归档与官方评委反馈报告（队伍编号：`#2623021`）。
+> **2026 年 [COMAP](https://www.comap.org/) 美国大学生数学建模竞赛（ICM）D 题《Managing Sports for Success》** 参赛论文归档与官方评委反馈报告（队伍编号：`#2623021`）。
 
 ---
 
